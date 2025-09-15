@@ -1,0 +1,18 @@
+{
+    "name": "SGP.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f1adaae38c260a14b878b860ff5c208b"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

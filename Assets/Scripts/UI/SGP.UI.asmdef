@@ -1,0 +1,16 @@
+{
+    "name": "SGP.UI",
+    "rootNamespace": "SGP.UI",
+    "references": [
+        "GUID:f1adaae38c260a14b878b860ff5c208b"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

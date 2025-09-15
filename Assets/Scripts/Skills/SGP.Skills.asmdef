@@ -1,0 +1,17 @@
+{
+    "name": "SGP.Skills",
+    "rootNamespace": "SGP.Skills",
+    "references": [
+        "GUID:f1adaae38c260a14b878b860ff5c208b",
+        "GUID:5f0b6721c49a7ca46bf775734b45f1ed"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

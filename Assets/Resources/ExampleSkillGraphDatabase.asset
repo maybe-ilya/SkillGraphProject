@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc60255e502f4d2ba05558369c0d6a3d, type: 3}
+  m_Name: ExampleSkillGraphDatabase
+  m_EditorClassIdentifier: 
+  _entries:
+  - GraphName: Example_1
+    TopologyAsset: {fileID: 11400000, guid: 85d966f644d741d4a8053387c3f122e3, type: 2}
+    SkillSetupAsset: {fileID: 11400000, guid: e0cbce2d918e11e48a469291d790705e, type: 2}
+    GraphViewPrefab: {fileID: 7522781863978495449, guid: a597fd2864fe40542b0a8fc0d471a889, type: 3}
+  - GraphName: Example_2
+    TopologyAsset: {fileID: 11400000, guid: 1a4b0266882e5294188a4f0d004fa69a, type: 2}
+    SkillSetupAsset: {fileID: 11400000, guid: 55182a80e120a4847a96174e6daefcfd, type: 2}
+    GraphViewPrefab: {fileID: 5947501748150601346, guid: 5da9fdd48c4b4ba48aee50ec70eb6d5d, type: 3}
+  - GraphName: RoundGraph
+    TopologyAsset: {fileID: 11400000, guid: 5dcbc982763365f4eabc4531882f55f1, type: 2}
+    SkillSetupAsset: {fileID: 11400000, guid: 2b897595315474c41b83b65dbfe69dc7, type: 2}
+    GraphViewPrefab: {fileID: 505252721270931901, guid: 856d6e6b6363b984e802fcf4ab2b7019, type: 3}

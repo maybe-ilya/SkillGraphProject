@@ -1,0 +1,20 @@
+{
+    "name": "SGP.Skills.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f1adaae38c260a14b878b860ff5c208b",
+        "GUID:6ca44466804f89344841b10e1481b8ad",
+        "GUID:5cfd0bb0bbd506f4d88d9ecc43739b37"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

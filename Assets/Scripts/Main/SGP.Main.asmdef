@@ -1,0 +1,20 @@
+{
+    "name": "SGP.Main",
+    "rootNamespace": "SGP.Main",
+    "references": [
+        "GUID:f1adaae38c260a14b878b860ff5c208b",
+        "GUID:5f0b6721c49a7ca46bf775734b45f1ed",
+        "GUID:5cfd0bb0bbd506f4d88d9ecc43739b37",
+        "GUID:d7c3f2383bcbf5f4faf6c840ae903796",
+        "GUID:3de88c88fbbb8f944b9210d496af9762"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

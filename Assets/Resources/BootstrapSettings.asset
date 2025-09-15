@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb336dae3fdd4a2d913339f1ca2dc0c7, type: 3}
+  m_Name: BootstrapSettings
+  m_EditorClassIdentifier: 
+  _skillGraphDatabase: {fileID: 11400000, guid: 10a6676b314827f48b4d5cd2a9198745, type: 2}
+  _uiCanvasPrefab: {fileID: 4177599420441257427, guid: f4371bad257a35c4fba6a9c1e738fbca, type: 3}
+  _skillsHandlerWindowPrefab: {fileID: 6142609460552738014, guid: d9876293b9e0c254f89088d85486f37b, type: 3}
+  _skillGraphNames:
+  - Example_1
+  - Example_2
+  - RoundGraph
+  _defaultSkillGraphIndex: 0
+  _presenterSkillPointsDelta: 1
